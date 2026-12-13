@@ -38,6 +38,7 @@ export const sectoresDetalle: SectorDetalle[] = [
         id: 'la-frontera',
         nombre: 'La Frontera Valle Cochamó',
         subnombre: 'Bed & Breakfast, Camping y Glamping',
+        detalleMapa: 'Habitaciones con baño privado, camping y glamping',
         tipo: 'Habitaciones con baño privado, camping y glamping',
         descripcion:
           'A orillas del río Cochamó y rodeado de bosque nativo, a 8 km del pueblo y a 500 metros del inicio del sendero. Son tres formas de quedarse en el mismo lugar: habitaciones con baño privado, camping y glamping.',

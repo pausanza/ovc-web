@@ -8,6 +8,8 @@ import 'leaflet/dist/leaflet.css'
 export interface PuntoLienzo {
   id: string
   nombre: string
+  /** Segunda línea de la etiqueta, más chica */
+  detalle?: string
   /** Decide el color del marcador: sector, referencia, alojamiento… */
   tipo: string
   lat: number
@@ -86,7 +88,7 @@ export function MapaLienzo({
       puntos.forEach((punto) => {
         const icono = L.divIcon({
           className: '',
-          html: `<span class="marcador marcador--${punto.tipo}" data-punto="${punto.id}"><span class="marcador__punto"></span><span class="marcador__nombre">${punto.nombre}</span></span>`,
+          html: `<span class="marcador marcador--${punto.tipo}" data-punto="${punto.id}"><span class="marcador__punto"></span><span class="marcador__nombre">${punto.nombre}${punto.detalle ? `<span class="marcador__detalle">${punto.detalle}</span>` : ''}</span></span>`,
           iconSize: [14, 14],
           iconAnchor: [7, 7],
         })
@@ -153,8 +155,8 @@ export function MapaLienzo({
           .sort((a, b) => a.lon - b.lon)
           .forEach((p) => {
             const { x, y } = instancia.latLngToContainerPoint([p.lat, p.lon])
-            const w = 8 + p.nombre.length * 7.2
-            const h = 22
+            const w = 8 + Math.max(p.nombre.length * 7.2, (p.detalle?.length ?? 0) * 6.2)
+            const h = p.detalle ? 36 : 22
             const rectDe: Record<(typeof LADOS)[number], Rect> = {
               abajo: { x1: x - w / 2, y1: y + 11, x2: x + w / 2, y2: y + 11 + h },
               arriba: { x1: x - w / 2, y1: y - 11 - h, x2: x + w / 2, y2: y - 11 },

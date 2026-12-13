@@ -50,6 +50,7 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
                   puntos: ubicados.map((a) => ({
                     id: a.id,
                     nombre: a.nombre,
+                    detalle: a.detalleMapa,
                     tipo: 'alojamiento',
                     lat: a.lat as number,
                     lon: a.lon as number,

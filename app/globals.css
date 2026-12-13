@@ -3031,3 +3031,5 @@ body:has(:is(.hero, .pagina-hero, .sector-hero)) .cabecera:not(.esta-fija) { bac
 
 /* Segunda línea del nombre de un alojamiento, debajo del nombre principal */
 .alojamiento__subnombre { display: block; font-size: 0.78em; font-weight: 400; margin-top: 2px; }
+/* Segunda línea de la etiqueta de un punto del mapa (ej. lo que ofrece un alojamiento) */
+.marcador__detalle { display: block; font-size: .66rem; font-weight: 500; }

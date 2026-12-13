@@ -125,6 +125,8 @@ export interface Alojamiento {
   nombre: string
   /** Segunda línea del nombre, debajo (ej. «Bed & Breakfast, Camping y Glamping») */
   subnombre?: string
+  /** Segunda línea de su etiqueta en el mapa, bajo el nombre */
+  detalleMapa?: string
   /** Camping, Refugio, Hostal… */
   tipo: string
   descripcion: string
