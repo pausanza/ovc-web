@@ -66,7 +66,7 @@ export const sectoresDetalle: SectorDetalle[] = [
         servicios: [
           'Cabaña para 6 personas con tinaja',
           'Sitio para camper o casa rodante',
-          'Camping a orillas del río Cochamó',
+          'Sitios de camping',
           'Duchas con agua caliente',
           'Lavaderos',
         ],
