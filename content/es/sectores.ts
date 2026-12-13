@@ -33,6 +33,7 @@ export const sectoresDetalle: SectorDetalle[] = [
     avisos: [
       'El registro al ingreso (check-in) y a la bajada (check-out) es por tu seguridad: es lo que permite buscarte si te accidentas o te extravías.',
     ],
+    mapaExtra: ['inicio-sendero'],
     alojamientos: [
       {
         id: 'la-frontera',

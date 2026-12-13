@@ -151,7 +151,7 @@ export function MapaLienzo({
         })
         const etiquetas: Rect[] = []
         puntos
-          .filter((p) => p.tipo === 'alojamiento')
+          .filter((p) => p.tipo === 'alojamiento' || (p.tipo === 'sector' && puntos.some((q) => q.tipo === 'alojamiento')))
           .sort((a, b) => a.lon - b.lon)
           .forEach((p) => {
             const { x, y } = instancia.latLngToContainerPoint([p.lat, p.lon])

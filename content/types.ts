@@ -150,6 +150,8 @@ export interface SectorDetalle {
   foto: Foto
   datosClave: { etiqueta: string; valor: string }[]
   alojamientos: Alojamiento[]
+  /** Puntos del mapa general (por su id) que se suman al mapa de alojamientos, como el Centro de Visitantes */
+  mapaExtra?: string[]
   /** Dónde comer y comprar en el sector, después de los alojamientos */
   comer?: {
     titulo: string

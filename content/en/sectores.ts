@@ -26,6 +26,7 @@ export const sectoresDetalle: SectorDetalle[] = [
     avisos: [
       'Signing in on the way up (check-in) and on the way down (check-out) is for your safety: it is what makes it possible to look for you if you are injured or lost.',
     ],
+    mapaExtra: ['inicio-sendero'],
     alojamientos: [
       {
         id: 'la-frontera',

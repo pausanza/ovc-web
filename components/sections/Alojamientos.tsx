@@ -1,3 +1,4 @@
+import { MapaAlojamientos } from '@/components/sections/MapaAlojamientos'
 import { Icon } from '@/components/ui/Icon'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { getContenido, type IconName, type Lang, type SectorDetalle, type TipoContacto } from '@/content'
@@ -43,6 +44,8 @@ export function Alojamientos({
           titulo={destacarSector ? sector.nombre : textos.dondeDormir}
           bajada={textos.lugaresParaDormir(sector.alojamientos.length)}
         />
+
+        <MapaAlojamientos lang={lang} sector={sector} />
 
         <div className="alojamientos">
           {sector.alojamientos.map((lugar) => (

@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
 import { MapaLienzo } from '@/components/sections/MapaLienzo'
+import { puntosDeAlojamientos } from '@/components/sections/MapaAlojamientos'
 import { Icon } from '@/components/ui/Icon'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { getContenido, type IconName, type Lang, type TipoContacto } from '@/content'
@@ -42,27 +43,11 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
       Object.fromEntries(
         dondeDormir.bloques.map((bloque) => {
           const sector = sectoresDetalle.find((s) => s.slug === bloque.slug)
-          const ubicados = (bloque.alojamientos ?? sector?.alojamientos ?? []).filter((a) => a.lat !== undefined && a.lon !== undefined)
-          return [
-            bloque.slug,
-            ubicados.length
-              ? {
-                  puntos: ubicados.map((a) => ({
-                    id: a.id,
-                    nombre: a.nombre,
-                    detalle: a.detalleMapa,
-                    tipo: 'alojamiento',
-                    lat: a.lat as number,
-                    lon: a.lon as number,
-                    descripcion: a.tipo,
-                  })),
-                  centro: { lat: ubicados[0].lat as number, lon: ubicados[0].lon as number, zoom: 14 },
-                }
-              : null,
-          ]
+          const alojamientos = bloque.alojamientos ?? sector?.alojamientos ?? []
+          return [bloque.slug, puntosDeAlojamientos(lang, { alojamientos, mapaExtra: sector?.mapaExtra })]
         }),
       ),
-    [dondeDormir.bloques, sectoresDetalle],
+    [dondeDormir.bloques, sectoresDetalle, lang],
   )
 
   return (
