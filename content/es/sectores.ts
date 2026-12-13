@@ -35,6 +35,21 @@ export const sectoresDetalle: SectorDetalle[] = [
     ],
     alojamientos: [
       {
+        id: 'trentren',
+        nombre: 'Trentren Cabaña, Camping y Camper',
+        tipo: 'Cabaña, camping y camper',
+        descripcion:
+          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 6 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
+        servicios: [
+          'Cabaña para 6 personas con tinaja',
+          'Sitio para camper o casa rodante',
+          'Camping a orillas del río Cochamó',
+          'Duchas con agua caliente',
+          'Lavaderos',
+        ],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
+      },
+      {
         id: 'la-frontera',
         nombre: 'La Frontera Valle Cochamó: Hostal, Camping y Glamping',
         tipo: 'Hostal, camping y glamping',
@@ -78,21 +93,6 @@ export const sectoresDetalle: SectorDetalle[] = [
         contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
         lat: -41.456587,
         lon: -72.220784,
-      },
-      {
-        id: 'trentren',
-        nombre: 'Trentren Cabaña, Camping y Camper',
-        tipo: 'Cabaña, camping y camper',
-        descripcion:
-          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 6 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
-        servicios: [
-          'Cabaña para 6 personas con tinaja',
-          'Sitio para camper o casa rodante',
-          'Camping a orillas del río Cochamó',
-          'Duchas con agua caliente',
-          'Lavaderos',
-        ],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
       },
     ],
     arrieros: {

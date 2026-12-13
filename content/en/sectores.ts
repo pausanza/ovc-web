@@ -28,6 +28,21 @@ export const sectoresDetalle: SectorDetalle[] = [
     ],
     alojamientos: [
       {
+        id: 'trentren',
+        nombre: 'Trentren Cabin, Camping and Camper',
+        tipo: 'Cabin, camping and camper',
+        descripcion:
+          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 6 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
+        servicios: [
+          'Cabin for 6 people with hot tub',
+          'Pitch for campervan or motorhome',
+          'Camping on the bank of the Cochamó river',
+          'Hot showers',
+          'Washing sinks',
+        ],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
+      },
+      {
         id: 'la-frontera',
         nombre: 'La Frontera Valle Cochamó: hostel, campsite and glamping',
         tipo: 'Hostel, campsite and glamping',
@@ -71,21 +86,6 @@ export const sectoresDetalle: SectorDetalle[] = [
         contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
         lat: -41.456587,
         lon: -72.220784,
-      },
-      {
-        id: 'trentren',
-        nombre: 'Trentren Cabin, Camping and Camper',
-        tipo: 'Cabin, camping and camper',
-        descripcion:
-          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 6 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
-        servicios: [
-          'Cabin for 6 people with hot tub',
-          'Pitch for campervan or motorhome',
-          'Camping on the bank of the Cochamó river',
-          'Hot showers',
-          'Washing sinks',
-        ],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
       },
     ],
     arrieros: {
