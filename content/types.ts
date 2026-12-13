@@ -540,8 +540,20 @@ export interface Contenido {
   dondeDormir: Encabezado & {
     /** Botón bajo la bajada, para ir a los horarios antes de elegir dónde dormir. */
     enlace?: Enlace
-    /** `atajo` es el nombre corto del botón que salta a ese bloque. */
-    bloques: { slug: string; atajo: string; titulo?: string; texto?: string; enlace?: Enlace; foto?: Foto }[]
+    /**
+     * `atajo` es el nombre corto del botón que salta a ese bloque. Si `slug`
+     * es un sector, muestra sus alojamientos; si no (como el pueblo), los
+     * alojamientos van en `alojamientos`.
+     */
+    bloques: {
+      slug: string
+      atajo: string
+      titulo?: string
+      texto?: string
+      enlace?: Enlace
+      foto?: Foto
+      alojamientos?: Alojamiento[]
+    }[]
   }
   comoAyudarPagina: Encabezado & {
     intro: string

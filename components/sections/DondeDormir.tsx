@@ -42,7 +42,7 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
       Object.fromEntries(
         dondeDormir.bloques.map((bloque) => {
           const sector = sectoresDetalle.find((s) => s.slug === bloque.slug)
-          const ubicados = (sector?.alojamientos ?? []).filter((a) => a.lat !== undefined && a.lon !== undefined)
+          const ubicados = (bloque.alojamientos ?? sector?.alojamientos ?? []).filter((a) => a.lat !== undefined && a.lon !== undefined)
           return [
             bloque.slug,
             ubicados.length
@@ -90,13 +90,14 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
 
         {dondeDormir.bloques.map((bloque) => {
           const sector = sectoresDetalle.find((s) => s.slug === bloque.slug)
-          if (!sector) return null
+          const alojamientos = bloque.alojamientos ?? sector?.alojamientos
+          if (!alojamientos) return null
           const mapa = mapas[bloque.slug]
 
           return (
             <div className="dormir" id={id && `${id}-${bloque.slug}`} key={bloque.slug}>
               <div className="dormir__cabecera revelar">
-                <h3>{bloque.titulo ?? sector.nombre}</h3>
+                <h3>{bloque.titulo ?? sector?.nombre}</h3>
                 {bloque.texto && (
                   <p className="dormir__texto">
                     {bloque.texto}{' '}
@@ -112,7 +113,7 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
               )}
 
               <div className="alojamientos alojamientos--fila">
-                {sector.alojamientos.map((lugar) => (
+                {alojamientos.map((lugar) => (
                   <article
                     className="alojamiento revelar"
                     key={lugar.id}
@@ -180,7 +181,7 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
                 ))}
               </div>
 
-              {sector.alojamientos.filter((l) => l.nota).map((lugar) => (
+              {alojamientos.filter((l) => l.nota).map((lugar) => (
                 <p className="dormir__aviso revelar" key={lugar.id}>
                   <strong>{lugar.nombre}:</strong> {lugar.nota}
                 </p>

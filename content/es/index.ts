@@ -350,7 +350,7 @@ export const contenido: Contenido = {
     eyebrow: 'Dónde dormir',
     titulo: 'Reserva tu lugar. Ayuda a cuidar el Valle.',
     bajada:
-      'El valle tiene una capacidad de visita que hay que respetar: reservar ordena el ingreso y cuida sus senderos, campings y ecosistemas. En La Junta, el corazón del valle, hay 4 alojamientos, y cerca del inicio del sendero hay 4 más, por si no alcanzas a subir dentro del horario. Cada uno se reserva directamente con la familia u operador que lo gestiona. **Es necesario tener la reserva confirmada antes de ir.**',
+      'El valle tiene una capacidad de visita que hay que respetar: reservar ordena el ingreso y cuida sus senderos, campings y ecosistemas. En La Junta, el corazón del valle, hay 4 alojamientos, y cerca del inicio del sendero hay 4 más, por si no alcanzas a subir dentro del horario. En el pueblo de Cochamó también puedes alojar. Cada uno se reserva directamente con la familia u operador que lo gestiona. **Es necesario tener la reserva confirmada antes de ir.**',
     enlace: { label: 'Revisa los horarios de ingreso', href: `${PORTADA}/como-visitar#horarios` },
     bloques: [
       {
@@ -365,6 +365,34 @@ export const contenido: Contenido = {
         texto:
           'Lugares donde dormir cerca del pueblo de Cochamó, por si no alcanzas a llegar dentro de los horarios permitidos de subida.',
         enlace: { label: 'Ver horarios de ingreso', href: `${PORTADA}/como-visitar#dia-vs-semana` },
+      },
+      {
+        slug: 'pueblo',
+        atajo: 'Pueblo de Cochamó',
+        titulo: 'En el pueblo de Cochamó',
+        texto:
+          'Para quienes prefieren dormir en el pueblo, a 8 km del inicio del sendero. Es el último punto con servicios antes de entrar al valle.',
+        alojamientos: [
+          {
+            id: 'hostal-cochamo',
+            nombre: 'Hostal Cochamó',
+            tipo: 'Hostal',
+            descripcion:
+              'En el pueblo de Cochamó, en calle El Bosque s/n, frente al aeródromo. Capacidad para 12 personas, en habitaciones con baño privado y desayuno incluido.',
+            servicios: [
+              'Habitaciones para 1, 2, 3 y 4 personas',
+              'Baño privado',
+              'Desayuno incluido',
+              'Estacionamiento',
+              'Wifi',
+              'Servicio de toallas',
+            ],
+            contactos: [
+              { tipo: 'telefono', valor: '+56 9 6135 2163', href: 'tel:+56961352163' },
+              { tipo: 'email', valor: 'info@hostalcochamo.com', href: 'mailto:info@hostalcochamo.com' },
+            ],
+          },
+        ],
       },
     ],
   },
