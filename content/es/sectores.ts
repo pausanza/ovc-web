@@ -25,7 +25,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       alt: 'Visitantes registrándose en el panel informativo del inicio del sendero',
     },
     datosClave: [
-      { etiqueta: 'Desde el pueblo', valor: '10 km por camino de ripio' },
+      { etiqueta: 'Desde el pueblo', valor: '8 km, de los cuales 6 km son de ripio' },
       { etiqueta: 'Registro', valor: 'Obligatorio, en el Centro de Visitantes' },
       { etiqueta: 'Hasta La Junta', valor: '13 km a pie o a caballo' },
       { etiqueta: 'Estacionamiento', valor: 'Al final del camino' },

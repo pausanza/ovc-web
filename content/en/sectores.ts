@@ -18,7 +18,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       alt: 'Visitors signing in at the information panel at the start of the trail',
     },
     datosClave: [
-      { etiqueta: 'From the town', valor: '10 km on a gravel road' },
+      { etiqueta: 'From the town', valor: '8 km, of which 6 km are gravel road' },
       { etiqueta: 'Registration', valor: 'Mandatory, at the Visitor Centre' },
       { etiqueta: 'To La Junta', valor: '13 km on foot or on horseback' },
       { etiqueta: 'Parking', valor: 'At the end of the road' },
