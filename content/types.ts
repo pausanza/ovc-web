@@ -150,6 +150,14 @@ export interface SectorDetalle {
   foto: Foto
   datosClave: { etiqueta: string; valor: string }[]
   alojamientos: Alojamiento[]
+  /** Dónde comer y comprar en el sector, después de los alojamientos */
+  comer?: {
+    titulo: string
+    bajada?: string
+    /** Rótulo sobre la lista de lo que ofrece cada lugar */
+    rotulo: string
+    lugares: { id: string; nombre: string; tipo: string; descripcion: string; ofrece: string[] }[]
+  }
   /** Avisos de seguridad propios del sector */
   avisos: string[]
   /** Bloque de arrieros, solo donde se contratan */

@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import { Boton } from '@/components/ui/Boton'
 import { Icon } from '@/components/ui/Icon'
 import { Alojamientos } from '@/components/sections/Alojamientos'
+import { DondeComer } from '@/components/sections/DondeComer'
 import { esIdioma, getContenido, IDIOMAS, type Lang } from '@/content'
 
 /** Las nueve combinaciones idioma × sector se generan en el build. */
@@ -133,6 +134,8 @@ export default async function PaginaSector({ params }: PageProps<'/[lang]/sector
       </section>
 
       <Alojamientos lang={lang} sector={sector} id="dormir" />
+
+      {sector.comer && <DondeComer comer={sector.comer} id="comer" />}
 
       {/* Arrieros, donde corresponde */}
       {sector.arrieros && (

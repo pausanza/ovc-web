@@ -92,6 +92,26 @@ export const sectoresDetalle: SectorDetalle[] = [
         lon: -72.220784,
       },
     ],
+    comer: {
+      titulo: 'Where to eat and shop',
+      bajada: 'If you are missing something before heading up, or want a bite when you come down, there is a place for it at the trailhead.',
+      rotulo: 'What you will find',
+      lugares: [
+        {
+          id: 'mercado-los-arrieros',
+          nombre: 'Mercado Particular Los Arrieros',
+          tipo: 'Grocery store and fast food',
+          descripcion: 'Next to the Los Pozones car park. General groceries and fast food.',
+          ofrece: [
+            'General groceries',
+            'Gas for camping stoves',
+            'Toiletries',
+            'Burgers, churrascos (steak sandwiches) and chips',
+            'Soft drinks and fresh juices',
+          ],
+        },
+      ],
+    },
     arrieros: {
       titulo: 'Muleteers and pack horses',
       texto:

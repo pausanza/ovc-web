@@ -99,6 +99,26 @@ export const sectoresDetalle: SectorDetalle[] = [
         lon: -72.220784,
       },
     ],
+    comer: {
+      titulo: 'Dónde comer y comprar',
+      bajada: 'Si te falta algo antes de subir o quieres comer algo al bajar, en el inicio del sendero hay dónde hacerlo.',
+      rotulo: 'Qué encontrarás',
+      lugares: [
+        {
+          id: 'mercado-los-arrieros',
+          nombre: 'Mercado Particular Los Arrieros',
+          tipo: 'Almacén y comida rápida',
+          descripcion: 'Al lado del Estacionamiento Los Pozones. Abarrotes en general y comida rápida.',
+          ofrece: [
+            'Abarrotes en general',
+            'Gas para la cocinilla',
+            'Útiles de aseo',
+            'Hamburguesas, churrascos y papas fritas',
+            'Bebidas y jugos naturales',
+          ],
+        },
+      ],
+    },
     arrieros: {
       titulo: 'Arrieros y pilcheros',
       texto:
