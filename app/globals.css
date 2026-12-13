@@ -2722,7 +2722,7 @@ p { text-wrap: pretty; }
 }
 .dormir__cabecera { margin-bottom: 20px; }
 .dormir__mapa { margin-bottom: 28px; }
-.dormir__mapa .mapa__lienzo { height: clamp(300px, 42vh, 420px); }
+.dormir__mapa .mapa__lienzo { height: clamp(380px, 55vh, 540px); }
 
 /* Marcadores de alojamiento; el resaltado responde al cursor sobre la tarjeta */
 .marcador--alojamiento .marcador__punto { background: var(--bosque-500); }

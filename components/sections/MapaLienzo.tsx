@@ -134,7 +134,8 @@ export function MapaLienzo({
       }
 
       if (cancelado) return
-      instancia.fitBounds(limites, { padding: [40, 40] })
+      // Abajo hay más margen: las etiquetas van bajo el punto y se cortaban.
+      instancia.fitBounds(limites, { paddingTopLeft: [40, 40], paddingBottomRight: [40, 70] })
 
       // Los alojamientos de un sector quedan a pocos metros y sus etiquetas se
       // pisan. Para cada uno se prueba un lado tras otro y se queda con el
