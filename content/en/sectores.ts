@@ -63,7 +63,7 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Hot showers',
           'Washing sinks',
         ],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
+        contactos: [{ tipo: 'whatsapp', valor: '+56 9 6907 8315', href: 'https://wa.me/56969078315' }],
       },
       {
         id: 'estacionamiento-los-pozones',
@@ -81,7 +81,7 @@ export const sectoresDetalle: SectorDetalle[] = [
         nombre: 'Camping El Laurel',
         tipo: 'Campsite',
         descripcion:
-          '10 km from the town of Cochamó and 100 metres before the end of the road, where the trail to La Junta begins.',
+          '8 km from the town of Cochamó and 100 metres before the end of the road, where the trail to La Junta begins.',
         servicios: ['Toilet and shower', 'Parking', 'River access'],
         contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
         lat: -41.456587,

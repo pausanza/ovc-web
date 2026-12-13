@@ -397,7 +397,7 @@ export const contenido: Contenido = {
               'Towels provided',
             ],
             contactos: [
-              { tipo: 'telefono', valor: '+56 9 6135 2163', href: 'tel:+56961352163' },
+              { tipo: 'whatsapp', valor: '+56 9 6135 2163', href: 'https://wa.me/56961352163' },
               { tipo: 'email', valor: 'info@hostalcochamo.com', href: 'mailto:info@hostalcochamo.com' },
             ],
           },

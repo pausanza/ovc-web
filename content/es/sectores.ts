@@ -70,7 +70,7 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Duchas con agua caliente',
           'Lavaderos',
         ],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
+        contactos: [{ tipo: 'whatsapp', valor: '+56 9 6907 8315', href: 'https://wa.me/56969078315' }],
       },
       {
         id: 'estacionamiento-los-pozones',
@@ -88,7 +88,7 @@ export const sectoresDetalle: SectorDetalle[] = [
         nombre: 'Camping El Laurel',
         tipo: 'Camping',
         descripcion:
-          'A 10 km del pueblo de Cochamó y a 100 metros antes del final del camino, donde empieza el sendero hacia La Junta.',
+          'A 8 km del pueblo de Cochamó y a 100 metros antes del final del camino, donde empieza el sendero hacia La Junta.',
         servicios: ['Baño y ducha', 'Estacionamiento', 'Acceso al río'],
         contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
         lat: -41.456587,
