@@ -106,6 +106,9 @@ export const sectoresDetalle: SectorDetalle[] = [
           { tipo: 'whatsapp', valor: '+56 9 8548 1545', href: 'https://wa.me/56985481545' },
           { tipo: 'instagram', valor: '@cochamoforestcamp', href: 'https://www.instagram.com/cochamoforestcamp/' },
         ],
+        // Aproximada: a mitad de camino entre La Frontera y Camping El Laurel.
+        lat: -41.457504,
+        lon: -72.222142,
       },
       {
         id: 'camping-el-laurel',
