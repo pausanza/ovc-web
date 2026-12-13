@@ -48,7 +48,10 @@ export function Alojamientos({
           {sector.alojamientos.map((lugar) => (
             <article className="alojamiento revelar" key={lugar.id}>
               <header className="alojamiento__cabecera">
-                <h3>{lugar.nombre}</h3>
+                <h3>
+                  {lugar.nombre}
+                  {lugar.subnombre && <span className="alojamiento__subnombre">{lugar.subnombre}</span>}
+                </h3>
                 <span className="alojamiento__tipo">{lugar.tipo}</span>
               </header>
 

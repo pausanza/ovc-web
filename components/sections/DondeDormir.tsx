@@ -122,7 +122,10 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
                     onBlur={() => setResaltado(null)}
                   >
                     <header className="alojamiento__cabecera">
-                      <h4>{lugar.nombre}</h4>
+                      <h4>
+                        {lugar.nombre}
+                        {lugar.subnombre && <span className="alojamiento__subnombre">{lugar.subnombre}</span>}
+                      </h4>
                       <span className="alojamiento__tipo">{lugar.tipo}</span>
                     </header>
 

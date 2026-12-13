@@ -123,6 +123,8 @@ export interface Contacto {
 export interface Alojamiento {
   id: string
   nombre: string
+  /** Segunda línea del nombre, debajo (ej. «Bed & Breakfast, Camping y Glamping») */
+  subnombre?: string
   /** Camping, Refugio, Hostal… */
   tipo: string
   descripcion: string
