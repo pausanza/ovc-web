@@ -106,7 +106,7 @@ export const sectoresDetalle: SectorDetalle[] = [
             'General groceries',
             'Gas for camping stoves',
             'Toiletries',
-            'Burgers, churrascos (steak sandwiches) and chips',
+            'Burgers, churrascos (steak sandwiches), empanadas and chips',
             'Soft drinks and fresh juices',
           ],
         },

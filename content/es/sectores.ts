@@ -113,7 +113,7 @@ export const sectoresDetalle: SectorDetalle[] = [
             'Abarrotes en general',
             'Gas para la cocinilla',
             'Útiles de aseo',
-            'Hamburguesas, churrascos y papas fritas',
+            'Hamburguesas, churrascos, empanadas y papas fritas',
             'Bebidas y jugos naturales',
           ],
         },
