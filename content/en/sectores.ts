@@ -67,9 +67,9 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Washing sinks',
         ],
         contactos: [{ tipo: 'whatsapp', valor: '+56 9 6907 8315', href: 'https://wa.me/56969078315' }],
-        // Aproximada: unos 200 m antes de La Frontera viniendo desde el pueblo.
-        lat: -41.459676,
-        lon: -72.225202,
+        // Aproximada: unos 80 m antes de La Frontera viniendo desde el pueblo.
+        lat: -41.458923,
+        lon: -72.22418,
       },
       {
         id: 'refugio-meli',
