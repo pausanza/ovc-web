@@ -50,8 +50,8 @@ export const sectoresDetalle: SectorDetalle[] = [
           { tipo: 'web', valor: 'lafronteravallecochamo.com', href: 'https://www.lafronteravallecochamo.com' },
           { tipo: 'instagram', valor: '@lafronteravallecochamo', href: 'https://www.instagram.com/lafronteravallecochamo/' },
         ],
-        lat: -41.461345,
-        lon: -72.226997,
+        lat: -41.458421,
+        lon: -72.223499,
       },
       {
         id: 'trentren',
@@ -67,9 +67,9 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Washing sinks',
         ],
         contactos: [{ tipo: 'whatsapp', valor: '+56 9 6907 8315', href: 'https://wa.me/56969078315' }],
-        // Aproximada: justo antes de La Frontera viniendo desde el pueblo.
-        lat: -41.4626,
-        lon: -72.2287,
+        // Aproximada: unos 200 m antes de La Frontera viniendo desde el pueblo.
+        lat: -41.459676,
+        lon: -72.225202,
       },
       {
         id: 'refugio-meli',
