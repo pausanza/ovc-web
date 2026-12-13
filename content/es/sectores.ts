@@ -78,28 +78,6 @@ export const sectoresDetalle: SectorDetalle[] = [
         lon: -72.2287,
       },
       {
-        id: 'estacionamiento-los-pozones',
-        nombre: 'Estacionamiento Los Pozones',
-        tipo: 'Estacionamiento',
-        descripcion:
-          'Por más de 16 años Los Pozones ha recibido a visitantes de todo el mundo. Un buen lugar para escuchar las historias de los primeros que llegaron al valle.',
-        servicios: ['Estacionamiento', 'Costa del río Cochamó', 'Almacén'],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 9262 4283', href: 'tel:+56992624283' }],
-        lat: -41.455869,
-        lon: -72.219876,
-      },
-      {
-        id: 'camping-el-laurel',
-        nombre: 'Camping El Laurel',
-        tipo: 'Camping',
-        descripcion:
-          'A 8 km del pueblo de Cochamó y a 100 metros antes del final del camino, donde empieza el sendero hacia La Junta.',
-        servicios: ['Baño y ducha', 'Estacionamiento', 'Acceso al río'],
-        contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
-        lat: -41.456587,
-        lon: -72.220784,
-      },
-      {
         id: 'refugio-meli',
         nombre: 'Refugio Melí',
         tipo: 'Alojamiento',
@@ -113,6 +91,28 @@ export const sectoresDetalle: SectorDetalle[] = [
         // Aproximada: frente al Estacionamiento Los Pozones.
         lat: -41.45565,
         lon: -72.22028,
+      },
+      {
+        id: 'camping-el-laurel',
+        nombre: 'Camping El Laurel',
+        tipo: 'Camping',
+        descripcion:
+          'A 8 km del pueblo de Cochamó y a 100 metros antes del final del camino, donde empieza el sendero hacia La Junta.',
+        servicios: ['Baño y ducha', 'Estacionamiento', 'Acceso al río'],
+        contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
+        lat: -41.456587,
+        lon: -72.220784,
+      },
+      {
+        id: 'estacionamiento-los-pozones',
+        nombre: 'Estacionamiento Los Pozones',
+        tipo: 'Estacionamiento',
+        descripcion:
+          'Por más de 16 años Los Pozones ha recibido a visitantes de todo el mundo. Un buen lugar para escuchar las historias de los primeros que llegaron al valle.',
+        servicios: ['Estacionamiento', 'Costa del río Cochamó', 'Almacén'],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 9262 4283', href: 'tel:+56992624283' }],
+        lat: -41.455869,
+        lon: -72.219876,
       },
     ],
     comer: {

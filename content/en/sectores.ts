@@ -71,28 +71,6 @@ export const sectoresDetalle: SectorDetalle[] = [
         lon: -72.2287,
       },
       {
-        id: 'estacionamiento-los-pozones',
-        nombre: 'Estacionamiento Los Pozones',
-        tipo: 'Parking',
-        descripcion:
-          'For more than 16 years Los Pozones has welcomed visitors from all over the world. A good place to hear the stories of the first people who came to the valley.',
-        servicios: ['Parking', 'Cochamó riverbank', 'Shop'],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 9262 4283', href: 'tel:+56992624283' }],
-        lat: -41.455869,
-        lon: -72.219876,
-      },
-      {
-        id: 'camping-el-laurel',
-        nombre: 'Camping El Laurel',
-        tipo: 'Campsite',
-        descripcion:
-          '8 km from the town of Cochamó and 100 metres before the end of the road, where the trail to La Junta begins.',
-        servicios: ['Toilet and shower', 'Parking', 'River access'],
-        contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
-        lat: -41.456587,
-        lon: -72.220784,
-      },
-      {
         id: 'refugio-meli',
         nombre: 'Refugio Melí',
         tipo: 'Lodging',
@@ -106,6 +84,28 @@ export const sectoresDetalle: SectorDetalle[] = [
         // Aproximada: frente al Estacionamiento Los Pozones.
         lat: -41.45565,
         lon: -72.22028,
+      },
+      {
+        id: 'camping-el-laurel',
+        nombre: 'Camping El Laurel',
+        tipo: 'Campsite',
+        descripcion:
+          '8 km from the town of Cochamó and 100 metres before the end of the road, where the trail to La Junta begins.',
+        servicios: ['Toilet and shower', 'Parking', 'River access'],
+        contactos: [{ tipo: 'telefono', valor: '+56 65 238 0769', href: 'tel:+56652380769' }],
+        lat: -41.456587,
+        lon: -72.220784,
+      },
+      {
+        id: 'estacionamiento-los-pozones',
+        nombre: 'Estacionamiento Los Pozones',
+        tipo: 'Parking',
+        descripcion:
+          'For more than 16 years Los Pozones has welcomed visitors from all over the world. A good place to hear the stories of the first people who came to the valley.',
+        servicios: ['Parking', 'Cochamó riverbank', 'Shop'],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 9262 4283', href: 'tel:+56992624283' }],
+        lat: -41.455869,
+        lon: -72.219876,
       },
     ],
     comer: {
