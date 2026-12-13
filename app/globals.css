@@ -3033,3 +3033,6 @@ body:has(:is(.hero, .pagina-hero, .sector-hero)) .cabecera:not(.esta-fija) { bac
 .alojamiento__subnombre { display: block; font-size: 0.78em; font-weight: 400; margin-top: 2px; }
 /* Segunda línea de la etiqueta de un punto del mapa (ej. lo que ofrece un alojamiento) */
 .marcador__detalle { display: block; font-size: .66rem; font-weight: 500; }
+/* Llamado a manejar lento por el camino de ripio */
+.llegar__camino { margin-top: 24px; margin-bottom: 0; }
+.llegar__camino-texto { margin: 0; font-size: .89rem; line-height: 1.55; }

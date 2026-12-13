@@ -570,6 +570,8 @@ export interface Contenido {
   comoLlegar: Encabezado & {
     /** Una ruta por cada forma de llegar en auto, con sus pasos en orden. */
     auto: { titulo: string; rutas: { titulo: string; pasos: string[] }[]; nota: string }
+    /** Llamado a manejar lento por el camino de ripio, que ya es parte del valle. */
+    camino?: { titulo: string; texto: string }
     /** Qué hacer si no se alcanza el horario de ingreso. */
     planB: { titulo: string; texto: string; cta: Enlace }
     bus: {

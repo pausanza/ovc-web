@@ -86,6 +86,16 @@ export function ComoLlegar({ lang }: { lang: Lang }) {
           </article>
         </div>
 
+        {comoLlegar.camino && (
+          <div className="llegar__advertencia llegar__camino revelar">
+            <p className="llegar__advertencia-titulo">
+              <Icon name="alerta" />
+              {comoLlegar.camino.titulo}
+            </p>
+            <p className="llegar__camino-texto">{comoLlegar.camino.texto}</p>
+          </div>
+        )}
+
         {/* El horario de ingreso no admite excepciones, así que quien no llega
             a tiempo necesita saber dónde dormir abajo antes de quedarse sin
             plan. */}

@@ -124,6 +124,11 @@ export const comoLlegar = {
     ],
     nota: 'Vehicles cannot be left parked on the road.',
   },
+  camino: {
+    titulo: 'Drive slowly: the gravel road is already part of the valley',
+    texto:
+      'On the road you may come across pudús, foxes and horses, and it has beautiful views of the mountains. It is in good condition, but it is not for speeding: please drive carefully and slowly. Driving fast raises a lot of dust, which harms the air quality and people’s lives, and covers the plants, keeping them from photosynthesising.',
+  },
   planB: {
     titulo: 'Running late, or missed the bus?',
     texto:

@@ -125,6 +125,11 @@ export const comoLlegar = {
     ],
     nota: 'El vehículo no puede quedar estacionado en la calle.',
   },
+  camino: {
+    titulo: 'Maneja lento: el camino de ripio ya es parte del valle',
+    texto:
+      'En el camino puedes encontrarte con pudúes, zorritos y caballos, y tiene vistas hermosas a las montañas. Está en buen estado, pero no es para correr: te pedimos manejar con precaución y a baja velocidad. Ir rápido levanta mucho polvo, que afecta la calidad del aire y la vida de las personas, y cubre las plantas, impidiéndoles hacer la fotosíntesis.',
+  },
   planB: {
     titulo: '¿Llegas tarde o perdiste el bus?',
     texto:
