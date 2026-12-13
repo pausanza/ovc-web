@@ -98,6 +98,18 @@ export const sectoresDetalle: SectorDetalle[] = [
         lat: -41.456587,
         lon: -72.220784,
       },
+      {
+        id: 'refugio-meli',
+        nombre: 'Refugio Melí',
+        tipo: 'Alojamiento',
+        descripcion: 'Refugio ubicado al inicio del sendero hacia La Junta.',
+        servicios: ['Habitaciones con baño privado', 'Internet', 'Calefacción', 'Cocina', 'Espacio común'],
+        contactos: [
+          { tipo: 'whatsapp', valor: '+56 9 7133 3349', href: 'https://wa.me/56971333349' },
+          { tipo: 'whatsapp', valor: '+56 9 4068 7225', href: 'https://wa.me/56940687225' },
+          { tipo: 'instagram', valor: '@refugiomelicochamo', href: 'https://www.instagram.com/refugiomelicochamo/' },
+        ],
+      },
     ],
     comer: {
       titulo: 'Dónde comer y comprar',

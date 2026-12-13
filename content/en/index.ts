@@ -359,7 +359,7 @@ export const contenido: Contenido = {
     eyebrow: 'Where to stay',
     titulo: 'Where to stay in the valley',
     bajada:
-      'La Junta, the heart of the valley, has 4 places to stay, and there are 4 more near the trailhead in case you cannot start the climb within the entry times. You can also stay in the village of Cochamó. Each one is run by a family or operator from the valley and is booked directly with them. **You need a confirmed booking before you go.**',
+      'La Junta, the heart of the valley, has 4 places to stay, and there are 5 more near the trailhead in case you cannot start the climb within the entry times. You can also stay in the village of Cochamó. Each one is run by a family or operator from the valley and is booked directly with them. **You need a confirmed booking before you go.**',
     enlace: { label: 'Check the entry times', href: `${PORTADA}/como-visitar#horarios` },
     bloques: [
       {

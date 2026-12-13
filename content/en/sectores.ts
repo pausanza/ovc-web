@@ -91,6 +91,18 @@ export const sectoresDetalle: SectorDetalle[] = [
         lat: -41.456587,
         lon: -72.220784,
       },
+      {
+        id: 'refugio-meli',
+        nombre: 'Refugio Melí',
+        tipo: 'Lodging',
+        descripcion: 'A refuge at the start of the trail to La Junta.',
+        servicios: ['Rooms with private bathroom', 'Internet', 'Heating', 'Kitchen', 'Common area'],
+        contactos: [
+          { tipo: 'whatsapp', valor: '+56 9 7133 3349', href: 'https://wa.me/56971333349' },
+          { tipo: 'whatsapp', valor: '+56 9 4068 7225', href: 'https://wa.me/56940687225' },
+          { tipo: 'instagram', valor: '@refugiomelicochamo', href: 'https://www.instagram.com/refugiomelicochamo/' },
+        ],
+      },
     ],
     comer: {
       titulo: 'Where to eat and shop',
