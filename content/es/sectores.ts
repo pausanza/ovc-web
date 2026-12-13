@@ -71,6 +71,9 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Lavaderos',
         ],
         contactos: [{ tipo: 'whatsapp', valor: '+56 9 6907 8315', href: 'https://wa.me/56969078315' }],
+        // Aproximada: justo antes de La Frontera viniendo desde el pueblo.
+        lat: -41.4626,
+        lon: -72.2287,
       },
       {
         id: 'estacionamiento-los-pozones',
