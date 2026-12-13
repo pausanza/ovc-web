@@ -257,7 +257,7 @@ export const horariosYContacto = {
     'Por tu seguridad debes registrarte al ingreso (check-in) y a la bajada (check-out) en el Centro de Visitantes. En caso de accidente o extravío, ese registro es lo que permite buscarte.',
   horarios: [
     { franja: '7:00 — 15:00 h', detalle: 'Acampar en los campings del sector La Junta, solo con reserva' },
-    { franja: '8:00 — 14:00 h', detalle: 'Lo mismo, durante marzo y abril' },
+    { franja: '8:00 — 14:00 h', detalle: 'Entrada si vas a acampar en La Junta durante marzo y abril' },
     { franja: '7:00 — 9:00 h', detalle: 'Ir por el día a La Junta o los Toboganes · aforo máximo 90 personas' },
     { franja: '12:00 — 16:00 h', detalle: 'Río Piedra' },
     { franja: '7:00 y 9:00 h', detalle: 'El Arco o Circuito La Herradura · exige muy buen estado físico' },

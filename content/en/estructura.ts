@@ -252,7 +252,7 @@ export const horariosYContacto = {
     'For your own safety you must sign in on the way up (check-in) and on the way down (check-out) at the Visitor Centre. If there is an accident or someone goes missing, that register is what makes a search possible.',
   horarios: [
     { franja: '7:00 am — 3:00 pm', detalle: 'Camping at the La Junta campsites, booking required' },
-    { franja: '8:00 am — 2:00 pm', detalle: 'The same, during March and April' },
+    { franja: '8:00 am — 2:00 pm', detalle: 'Entry if you are camping at La Junta in March and April' },
     { franja: '7:00 — 9:00 am', detalle: 'Day trips to La Junta or the Toboganes waterfalls · maximum 90 people' },
     { franja: '12:00 — 4:00 pm', detalle: 'Río Piedra' },
     { franja: '7:00 and 9:00 am', detalle: 'El Arco or the La Herradura circuit · requires very good fitness' },
