@@ -63,9 +63,9 @@ export const sectoresDetalle: SectorDetalle[] = [
         nombre: 'Trentren Cabaña, Camping y Camper',
         tipo: 'Cabaña, camping y camper',
         descripcion:
-          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 6 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
+          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 5 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
         servicios: [
-          'Cabaña para 6 personas con tinaja',
+          'Cabaña para 5 personas con tinaja',
           'Sitio para camper o casa rodante',
           'Sitios de camping',
           'Duchas con agua caliente',

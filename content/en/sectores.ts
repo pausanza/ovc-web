@@ -56,9 +56,9 @@ export const sectoresDetalle: SectorDetalle[] = [
         nombre: 'Trentren Cabin, Camping and Camper',
         tipo: 'Cabin, camping and camper',
         descripcion:
-          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 6 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
+          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 5 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
         servicios: [
-          'Cabin for 6 people with hot tub',
+          'Cabin for 5 people with hot tub',
           'Pitch for campervan or motorhome',
           'Camping pitches',
           'Hot showers',
