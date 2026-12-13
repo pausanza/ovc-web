@@ -42,6 +42,7 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Hot shower',
           'River access',
           'Free parking',
+          'Wifi',
         ],
         contactos: [
           { tipo: 'whatsapp', valor: '+56 9 8554 9033', href: 'https://wa.me/56985549033' },
