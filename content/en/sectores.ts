@@ -29,8 +29,8 @@ export const sectoresDetalle: SectorDetalle[] = [
     alojamientos: [
       {
         id: 'la-frontera',
-        nombre: 'La Frontera Valle Cochamó: hostel, campsite and glamping',
-        tipo: 'Hostel, campsite and glamping',
+        nombre: 'La Frontera Valle Cochamó: Bed & Breakfast, Camping and Glamping',
+        tipo: 'Rooms with private bathroom, camping and glamping',
         descripcion:
           'On the bank of the Cochamó river, surrounded by native forest, 8 km from the village and 500 metres from the start of the trail. Three ways to stay in the same place: rooms with private bathroom, camping and glamping.',
         servicios: [
@@ -40,7 +40,6 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Hot shower',
           'River access',
           'Free parking',
-          'Bike hire',
         ],
         contactos: [
           { tipo: 'whatsapp', valor: '+56 9 8554 9033', href: 'https://wa.me/56985549033' },
