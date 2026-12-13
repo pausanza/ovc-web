@@ -72,6 +72,21 @@ export const sectoresDetalle: SectorDetalle[] = [
         lat: -41.456587,
         lon: -72.220784,
       },
+      {
+        id: 'trentren',
+        nombre: 'Trentren Cabin, Camping and Camper',
+        tipo: 'Cabin, camping and camper',
+        descripcion:
+          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 6 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
+        servicios: [
+          'Cabin for 6 people with hot tub',
+          'Pitch for campervan or motorhome',
+          'Camping on the bank of the Cochamó river',
+          'Hot showers',
+          'Washing sinks',
+        ],
+        contactos: [],
+      },
     ],
     arrieros: {
       titulo: 'Muleteers and pack horses',

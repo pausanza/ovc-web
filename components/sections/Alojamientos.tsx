@@ -70,22 +70,26 @@ export function Alojamientos({
                 </>
               )}
 
-              <h4 className="alojamiento__subtitulo">{textos.contacto}</h4>
-              <ul className="alojamiento__contactos">
-                {lugar.contactos.map((contacto) => (
-                  <li key={contacto.href}>
-                    <a
-                      href={contacto.href}
-                      {...(contacto.href.startsWith('http')
-                        ? { target: '_blank', rel: 'noopener noreferrer' }
-                        : {})}
-                    >
-                      <Icon name={ICONO_CONTACTO[contacto.tipo]} />
-                      {contacto.valor}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              {lugar.contactos.length > 0 && (
+                <>
+                  <h4 className="alojamiento__subtitulo">{textos.contacto}</h4>
+                  <ul className="alojamiento__contactos">
+                    {lugar.contactos.map((contacto) => (
+                      <li key={contacto.href}>
+                        <a
+                          href={contacto.href}
+                          {...(contacto.href.startsWith('http')
+                            ? { target: '_blank', rel: 'noopener noreferrer' }
+                            : {})}
+                        >
+                          <Icon name={ICONO_CONTACTO[contacto.tipo]} />
+                          {contacto.valor}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
 
               {lugar.reserva && (
                 <a

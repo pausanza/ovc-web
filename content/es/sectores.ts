@@ -79,6 +79,21 @@ export const sectoresDetalle: SectorDetalle[] = [
         lat: -41.456587,
         lon: -72.220784,
       },
+      {
+        id: 'trentren',
+        nombre: 'Trentren Cabaña, Camping y Camper',
+        tipo: 'Cabaña, camping y camper',
+        descripcion:
+          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 6 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
+        servicios: [
+          'Cabaña para 6 personas con tinaja',
+          'Sitio para camper o casa rodante',
+          'Camping a orillas del río Cochamó',
+          'Duchas con agua caliente',
+          'Lavaderos',
+        ],
+        contactos: [],
+      },
     ],
     arrieros: {
       titulo: 'Arrieros y pilcheros',

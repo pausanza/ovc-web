@@ -142,22 +142,26 @@ export function DondeDormir({ lang, id }: { lang: Lang; id?: string }) {
                       </>
                     )}
 
-                    <h5 className="alojamiento__subtitulo">{textos.contacto}</h5>
-                    <ul className="alojamiento__contactos">
-                      {lugar.contactos.map((contacto) => (
-                        <li key={contacto.href}>
-                          <a
-                            href={contacto.href}
-                            {...(contacto.href.startsWith('http')
-                              ? { target: '_blank', rel: 'noopener noreferrer' }
-                              : {})}
-                          >
-                            <Icon name={ICONO_CONTACTO[contacto.tipo]} />
-                            {contacto.valor}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
+                    {lugar.contactos.length > 0 && (
+                      <>
+                        <h5 className="alojamiento__subtitulo">{textos.contacto}</h5>
+                        <ul className="alojamiento__contactos">
+                          {lugar.contactos.map((contacto) => (
+                            <li key={contacto.href}>
+                              <a
+                                href={contacto.href}
+                                {...(contacto.href.startsWith('http')
+                                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                                  : {})}
+                              >
+                                <Icon name={ICONO_CONTACTO[contacto.tipo]} />
+                                {contacto.valor}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </>
+                    )}
 
                     {lugar.reserva && (
                       <a
