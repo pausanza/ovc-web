@@ -85,7 +85,7 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Hot showers',
           'Washing sinks',
         ],
-        contactos: [],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
       },
     ],
     arrieros: {
