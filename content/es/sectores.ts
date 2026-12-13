@@ -51,6 +51,7 @@ export const sectoresDetalle: SectorDetalle[] = [
           'Acceso al río',
           'Estacionamiento gratis',
           'Wifi',
+          'Quincho techado',
         ],
         contactos: [
           { tipo: 'whatsapp', valor: '+56 9 8554 9033', href: 'https://wa.me/56985549033' },
@@ -114,6 +115,26 @@ export const sectoresDetalle: SectorDetalle[] = [
         contactos: [{ tipo: 'telefono', valor: '+56 9 9262 4283', href: 'tel:+56992624283' }],
         lat: -41.455869,
         lon: -72.219876,
+      },
+      {
+        id: 'forest-camp',
+        nombre: 'Glamping Forest Camp',
+        tipo: 'Glamping y camping',
+        descripcion:
+          '¡Duerme en la naturaleza con comodidad! Carpas de glamping equipadas con cama, sacos de dormir, almohadas y kit de cocina.',
+        servicios: [
+          'Carpas de glamping equipadas',
+          'Arriendo de equipo de camping',
+          'Baños',
+          'Ducha caliente',
+          'Quincho techado',
+          'Acceso al río Cochamó',
+          'Estacionamiento',
+        ],
+        contactos: [
+          { tipo: 'whatsapp', valor: '+56 9 8548 1545', href: 'https://wa.me/56985481545' },
+          { tipo: 'instagram', valor: '@cochamoforestcamp', href: 'https://www.instagram.com/cochamoforestcamp/' },
+        ],
       },
     ],
     comer: {

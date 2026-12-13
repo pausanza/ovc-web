@@ -133,7 +133,7 @@ export const comoLlegar = {
   planB: {
     titulo: '¿Llegas tarde o perdiste el bus?',
     texto:
-      'El ingreso al sendero cierra a las 15:00. Puedes dormir cerca del inicio del sendero y subir temprano al día siguiente: en ese sector están La Frontera, Trentren, Camping El Laurel, Camping Los Pozones y Refugio Melí.',
+      'El ingreso al sendero cierra a las 15:00. Puedes dormir cerca del inicio del sendero y subir temprano al día siguiente: en ese sector están La Frontera, Trentren, Camping El Laurel, Camping Los Pozones, Refugio Melí y Glamping Forest Camp.',
     cta: { label: 'Ver dónde dormir', href: `${PORTADA}/como-visitar#dormir-inicio-sendero` },
   },
   bus: {
