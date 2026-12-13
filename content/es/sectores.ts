@@ -81,22 +81,6 @@ export const sectoresDetalle: SectorDetalle[] = [
         lon: -72.22418,
       },
       {
-        id: 'refugio-meli',
-        nombre: 'Refugio Melí',
-        detalleMapa: 'Habitaciones con baño privado',
-        tipo: 'Alojamiento',
-        descripcion: 'Refugio ubicado al inicio del sendero hacia La Junta.',
-        servicios: ['Habitaciones con baño privado', 'Internet', 'Calefacción', 'Cocina', 'Espacio común'],
-        contactos: [
-          { tipo: 'whatsapp', valor: '+56 9 7133 3349', href: 'https://wa.me/56971333349' },
-          { tipo: 'whatsapp', valor: '+56 9 4068 7225', href: 'https://wa.me/56940687225' },
-          { tipo: 'instagram', valor: '@refugiomelicochamo', href: 'https://www.instagram.com/refugiomelicochamo/' },
-        ],
-        // Aproximada: frente al Estacionamiento Los Pozones.
-        lat: -41.45565,
-        lon: -72.22028,
-      },
-      {
         id: 'forest-camp',
         nombre: 'Glamping Forest Camp',
         detalleMapa: 'Glamping, camping y arriendo de equipo',
@@ -119,6 +103,22 @@ export const sectoresDetalle: SectorDetalle[] = [
         // Aproximada: a mitad de camino entre La Frontera y Camping El Laurel.
         lat: -41.457504,
         lon: -72.222142,
+      },
+      {
+        id: 'refugio-meli',
+        nombre: 'Refugio Melí',
+        detalleMapa: 'Habitaciones con baño privado',
+        tipo: 'Alojamiento',
+        descripcion: 'Refugio ubicado al inicio del sendero hacia La Junta.',
+        servicios: ['Habitaciones con baño privado', 'Internet', 'Calefacción', 'Cocina', 'Espacio común'],
+        contactos: [
+          { tipo: 'whatsapp', valor: '+56 9 7133 3349', href: 'https://wa.me/56971333349' },
+          { tipo: 'whatsapp', valor: '+56 9 4068 7225', href: 'https://wa.me/56940687225' },
+          { tipo: 'instagram', valor: '@refugiomelicochamo', href: 'https://www.instagram.com/refugiomelicochamo/' },
+        ],
+        // Aproximada: frente al Estacionamiento Los Pozones.
+        lat: -41.45565,
+        lon: -72.22028,
       },
       {
         id: 'camping-el-laurel',
