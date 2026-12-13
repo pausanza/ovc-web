@@ -64,6 +64,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'trentren',
         nombre: 'Trentren Cabaña, Camping y Camper',
+        detalleMapa: 'Cabaña con tinaja, camper y camping',
         tipo: 'Cabaña, camping y camper',
         descripcion:
           'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 5 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
@@ -82,6 +83,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'refugio-meli',
         nombre: 'Refugio Melí',
+        detalleMapa: 'Habitaciones con baño privado',
         tipo: 'Alojamiento',
         descripcion: 'Refugio ubicado al inicio del sendero hacia La Junta.',
         servicios: ['Habitaciones con baño privado', 'Internet', 'Calefacción', 'Cocina', 'Espacio común'],
@@ -97,6 +99,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'forest-camp',
         nombre: 'Glamping Forest Camp',
+        detalleMapa: 'Glamping, camping y arriendo de equipo',
         tipo: 'Glamping y camping',
         descripcion:
           '¡Duerme en la naturaleza con comodidad! Carpas de glamping equipadas con cama, sacos de dormir, almohadas y kit de cocina.',
@@ -120,6 +123,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'camping-el-laurel',
         nombre: 'Camping El Laurel',
+        detalleMapa: 'Camping con baño y ducha',
         tipo: 'Camping',
         descripcion:
           'A 8 km del pueblo de Cochamó y a 100 metros antes del final del camino, donde empieza el sendero hacia La Junta.',
@@ -131,6 +135,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'estacionamiento-los-pozones',
         nombre: 'Estacionamiento Los Pozones',
+        detalleMapa: 'Estacionamiento y almacén',
         tipo: 'Estacionamiento',
         descripcion:
           'Por más de 16 años Los Pozones ha recibido a visitantes de todo el mundo. Un buen lugar para escuchar las historias de los primeros que llegaron al valle.',

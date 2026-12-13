@@ -57,6 +57,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'trentren',
         nombre: 'Trentren Cabin, Camping and Camper',
+        detalleMapa: 'Cabin with hot tub, camper and camping',
         tipo: 'Cabin, camping and camper',
         descripcion:
           'Near the start of the trail, on the bank of the Cochamó river. A cabin for 5 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
@@ -75,6 +76,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'refugio-meli',
         nombre: 'Refugio Melí',
+        detalleMapa: 'Rooms with private bathroom',
         tipo: 'Lodging',
         descripcion: 'A refuge at the start of the trail to La Junta.',
         servicios: ['Rooms with private bathroom', 'Internet', 'Heating', 'Kitchen', 'Common area'],
@@ -90,6 +92,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'forest-camp',
         nombre: 'Glamping Forest Camp',
+        detalleMapa: 'Glamping, camping and gear hire',
         tipo: 'Glamping and camping',
         descripcion:
           'Sleep in nature in comfort! Glamping tents equipped with a bed, sleeping bags, pillows and a cooking kit.',
@@ -113,6 +116,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'camping-el-laurel',
         nombre: 'Camping El Laurel',
+        detalleMapa: 'Camping with toilet and shower',
         tipo: 'Campsite',
         descripcion:
           '8 km from the town of Cochamó and 100 metres before the end of the road, where the trail to La Junta begins.',
@@ -124,6 +128,7 @@ export const sectoresDetalle: SectorDetalle[] = [
       {
         id: 'estacionamiento-los-pozones',
         nombre: 'Estacionamiento Los Pozones',
+        detalleMapa: 'Parking and grocery store',
         tipo: 'Parking',
         descripcion:
           'For more than 16 years Los Pozones has welcomed visitors from all over the world. A good place to hear the stories of the first people who came to the valley.',
