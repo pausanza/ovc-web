@@ -347,8 +347,8 @@ export const contenido: Contenido = {
   ],
 
   dondeDormir: {
-    eyebrow: 'Dónde dormir',
-    titulo: 'Reserva tu lugar. Ayuda a cuidar el Valle.',
+    eyebrow: 'Reserva tu lugar y ayuda a cuidar el Valle',
+    titulo: 'Dónde dormir',
     bajada:
       'El valle tiene una capacidad de visita que hay que respetar: reservar ordena el ingreso y cuida sus senderos, campings y ecosistemas. En La Junta, el corazón del valle, hay 4 alojamientos, y cerca del inicio del sendero hay 5 más, por si no alcanzas a subir dentro del horario. En el pueblo de Cochamó también puedes alojar. Cada uno se reserva directamente con la familia u operador que lo gestiona. **Es necesario tener la reserva confirmada antes de ir.**',
     enlace: { label: 'Revisa los horarios de ingreso', href: `${PORTADA}/como-visitar#horarios` },

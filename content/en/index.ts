@@ -356,8 +356,8 @@ export const contenido: Contenido = {
   ],
 
   dondeDormir: {
-    eyebrow: 'Where to stay',
-    titulo: 'Where to stay in the valley',
+    eyebrow: 'Book your place and help care for the valley',
+    titulo: 'Where to stay',
     bajada:
       'La Junta, the heart of the valley, has 4 places to stay, and there are 5 more near the trailhead in case you cannot start the climb within the entry times. You can also stay in the village of Cochamó. Each one is run by a family or operator from the valley and is booked directly with them. **You need a confirmed booking before you go.**',
     enlace: { label: 'Check the entry times', href: `${PORTADA}/como-visitar#horarios` },
