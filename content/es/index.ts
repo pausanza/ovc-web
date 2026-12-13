@@ -378,7 +378,7 @@ export const contenido: Contenido = {
             nombre: 'Hostal Cochamó',
             tipo: 'Hostal',
             descripcion:
-              'En el pueblo de Cochamó, en calle El Bosque s/n, frente al aeródromo. Capacidad para 12 personas, en habitaciones con baño privado y desayuno incluido.',
+              'En el pueblo de Cochamó, en calle El Bosque s/n, frente al aeródromo. Capacidad para 12 personas, en habitaciones con baño privado y desayuno incluido. Atención personalizada de sus propios dueños.',
             servicios: [
               'Habitaciones para 1, 2, 3 y 4 personas',
               'Baño privado',

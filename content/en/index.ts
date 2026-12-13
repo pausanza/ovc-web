@@ -387,7 +387,7 @@ export const contenido: Contenido = {
             nombre: 'Hostal Cochamó',
             tipo: 'Guesthouse',
             descripcion:
-              'In the village of Cochamó, on calle El Bosque s/n, opposite the airfield. Room for 12 people, in rooms with private bathroom and breakfast included.',
+              'In the village of Cochamó, on calle El Bosque s/n, opposite the airfield. Room for 12 people, in rooms with private bathroom and breakfast included. Personal attention from the owners themselves.',
             servicios: [
               'Rooms for 1, 2, 3 and 4 people',
               'Private bathroom',
