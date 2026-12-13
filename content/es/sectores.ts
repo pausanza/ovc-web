@@ -46,12 +46,12 @@ export const sectoresDetalle: SectorDetalle[] = [
         servicios: [
           'Habitaciones con baño privado y desayuno incluido',
           'Sitios de camping',
+          'Quincho techado',
           'Glamping',
           'Ducha con agua caliente',
           'Acceso al río',
           'Estacionamiento gratis',
           'Wifi',
-          'Quincho techado',
         ],
         contactos: [
           { tipo: 'whatsapp', valor: '+56 9 8554 9033', href: 'https://wa.me/56985549033' },

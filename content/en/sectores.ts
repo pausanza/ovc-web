@@ -39,12 +39,12 @@ export const sectoresDetalle: SectorDetalle[] = [
         servicios: [
           'Rooms with private bathroom and breakfast included',
           'Camping pitches',
+          'Covered barbecue area',
           'Glamping',
           'Hot shower',
           'River access',
           'Free parking',
           'Wifi',
-          'Covered barbecue area',
         ],
         contactos: [
           { tipo: 'whatsapp', valor: '+56 9 8554 9033', href: 'https://wa.me/56985549033' },
