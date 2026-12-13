@@ -88,6 +88,26 @@ export const sectoresDetalle: SectorDetalle[] = [
         lon: -72.22028,
       },
       {
+        id: 'forest-camp',
+        nombre: 'Glamping Forest Camp',
+        tipo: 'Glamping and camping',
+        descripcion:
+          'Sleep in nature in comfort! Glamping tents equipped with a bed, sleeping bags, pillows and a cooking kit.',
+        servicios: [
+          'Equipped glamping tents',
+          'Camping gear hire',
+          'Toilets',
+          'Hot shower',
+          'Covered barbecue area',
+          'Access to the Cochamó river',
+          'Parking',
+        ],
+        contactos: [
+          { tipo: 'whatsapp', valor: '+56 9 8548 1545', href: 'https://wa.me/56985481545' },
+          { tipo: 'instagram', valor: '@cochamoforestcamp', href: 'https://www.instagram.com/cochamoforestcamp/' },
+        ],
+      },
+      {
         id: 'camping-el-laurel',
         nombre: 'Camping El Laurel',
         tipo: 'Campsite',
@@ -108,26 +128,6 @@ export const sectoresDetalle: SectorDetalle[] = [
         contactos: [{ tipo: 'telefono', valor: '+56 9 9262 4283', href: 'tel:+56992624283' }],
         lat: -41.455869,
         lon: -72.219876,
-      },
-      {
-        id: 'forest-camp',
-        nombre: 'Glamping Forest Camp',
-        tipo: 'Glamping and camping',
-        descripcion:
-          'Sleep in nature in comfort! Glamping tents equipped with a bed, sleeping bags, pillows and a cooking kit.',
-        servicios: [
-          'Equipped glamping tents',
-          'Camping gear hire',
-          'Toilets',
-          'Hot shower',
-          'Covered barbecue area',
-          'Access to the Cochamó river',
-          'Parking',
-        ],
-        contactos: [
-          { tipo: 'whatsapp', valor: '+56 9 8548 1545', href: 'https://wa.me/56985481545' },
-          { tipo: 'instagram', valor: '@cochamoforestcamp', href: 'https://www.instagram.com/cochamoforestcamp/' },
-        ],
       },
     ],
     comer: {
