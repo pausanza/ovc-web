@@ -28,28 +28,13 @@ export const sectoresDetalle: SectorDetalle[] = [
     ],
     alojamientos: [
       {
-        id: 'trentren',
-        nombre: 'Trentren Cabin, Camping and Camper',
-        tipo: 'Cabin, camping and camper',
-        descripcion:
-          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 6 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
-        servicios: [
-          'Cabin for 6 people with hot tub',
-          'Pitch for campervan or motorhome',
-          'Camping on the bank of the Cochamó river',
-          'Hot showers',
-          'Washing sinks',
-        ],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
-      },
-      {
         id: 'la-frontera',
         nombre: 'La Frontera Valle Cochamó: hostel, campsite and glamping',
         tipo: 'Hostel, campsite and glamping',
         descripcion:
           'On the bank of the Cochamó river, surrounded by native forest, 8 km from the village and 500 metres from the start of the trail. Three ways to stay in the same place: rooms with private bathroom, camping and glamping.',
         servicios: [
-          'Rooms with private bathroom',
+          'Rooms with private bathroom and breakfast included',
           'Camping pitches',
           'Glamping',
           'Hot shower',
@@ -64,6 +49,21 @@ export const sectoresDetalle: SectorDetalle[] = [
         ],
         lat: -41.461345,
         lon: -72.226997,
+      },
+      {
+        id: 'trentren',
+        nombre: 'Trentren Cabin, Camping and Camper',
+        tipo: 'Cabin, camping and camper',
+        descripcion:
+          'Near the start of the trail, on the bank of the Cochamó river. A cabin for 6 people with a hot tub, pitches for campervans and motorhomes, and camping by the river.',
+        servicios: [
+          'Cabin for 6 people with hot tub',
+          'Pitch for campervan or motorhome',
+          'Camping on the bank of the Cochamó river',
+          'Hot showers',
+          'Washing sinks',
+        ],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
       },
       {
         id: 'estacionamiento-los-pozones',

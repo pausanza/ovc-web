@@ -35,28 +35,13 @@ export const sectoresDetalle: SectorDetalle[] = [
     ],
     alojamientos: [
       {
-        id: 'trentren',
-        nombre: 'Trentren Cabaña, Camping y Camper',
-        tipo: 'Cabaña, camping y camper',
-        descripcion:
-          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 6 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
-        servicios: [
-          'Cabaña para 6 personas con tinaja',
-          'Sitio para camper o casa rodante',
-          'Camping a orillas del río Cochamó',
-          'Duchas con agua caliente',
-          'Lavaderos',
-        ],
-        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
-      },
-      {
         id: 'la-frontera',
         nombre: 'La Frontera Valle Cochamó: Hostal, Camping y Glamping',
         tipo: 'Hostal, camping y glamping',
         descripcion:
           'A orillas del río Cochamó y rodeado de bosque nativo, a 8 km del pueblo y a 500 metros del inicio del sendero. Son tres formas de quedarse en el mismo lugar: habitaciones con baño privado, camping y glamping.',
         servicios: [
-          'Habitaciones con baño privado',
+          'Habitaciones con baño privado y desayuno incluido',
           'Sitios de camping',
           'Glamping',
           'Ducha con agua caliente',
@@ -71,6 +56,21 @@ export const sectoresDetalle: SectorDetalle[] = [
         ],
         lat: -41.461345,
         lon: -72.226997,
+      },
+      {
+        id: 'trentren',
+        nombre: 'Trentren Cabaña, Camping y Camper',
+        tipo: 'Cabaña, camping y camper',
+        descripcion:
+          'Cerca del inicio del sendero, a orillas del río Cochamó. Una cabaña para 6 personas con tinaja, sitios para camper o casa rodante y camping junto al río.',
+        servicios: [
+          'Cabaña para 6 personas con tinaja',
+          'Sitio para camper o casa rodante',
+          'Camping a orillas del río Cochamó',
+          'Duchas con agua caliente',
+          'Lavaderos',
+        ],
+        contactos: [{ tipo: 'telefono', valor: '+56 9 6907 8315', href: 'tel:+56969078315' }],
       },
       {
         id: 'estacionamiento-los-pozones',
