@@ -103,6 +103,9 @@ export const sectoresDetalle: SectorDetalle[] = [
           { tipo: 'whatsapp', valor: '+56 9 4068 7225', href: 'https://wa.me/56940687225' },
           { tipo: 'instagram', valor: '@refugiomelicochamo', href: 'https://www.instagram.com/refugiomelicochamo/' },
         ],
+        // Aproximada: frente al Estacionamiento Los Pozones.
+        lat: -41.45565,
+        lon: -72.22028,
       },
     ],
     comer: {
