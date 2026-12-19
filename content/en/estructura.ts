@@ -314,7 +314,7 @@ export const destinoAportes = {
       dato: '15,000',
       titulo: 'Visitors at most each season',
       texto:
-        'The Visitor Centre runs from December to April: it informs, registers people in and out, and coordinates with the campsites, the muleteers and the police whenever someone is lost or injured.',
+        'The Visitor Centre runs from December to April. It informs and educates every visitor: what the main trail and the high-altitude trails are like, how to walk them safely and what to do in case of an accident. It registers people in and out, monitors the trail and organises clean-up days. It also coordinates with the campsites, the muleteers, the police and the authorities whenever someone is lost or injured.',
     },
     {
       icono: 'sendero' as const,

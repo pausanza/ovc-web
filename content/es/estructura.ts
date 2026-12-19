@@ -318,7 +318,7 @@ export const destinoAportes = {
       dato: '15.000',
       titulo: 'Visitantes como máximo cada temporada',
       texto:
-        'El Centro de Visitantes funciona entre diciembre y abril: informa, registra entradas y salidas, y coordina con los campings, los arrieros y Carabineros cuando hay alguien perdido o accidentado.',
+        'El Centro de Visitantes funciona entre diciembre y abril. Informa y educa a cada visitante: cómo es el sendero y los senderos de altura, cómo recorrerlos de forma segura y qué hacer en caso de accidente. Registra entradas y salidas, monitorea el sendero y organiza jornadas de limpieza. Además, se coordina con los campings, los arrieros, Carabineros y las autoridades cuando hay alguien perdido o accidentado.',
     },
     {
       icono: 'sendero' as const,
