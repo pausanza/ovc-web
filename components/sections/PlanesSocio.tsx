@@ -88,7 +88,6 @@ export function PlanesSocio({ lang, destino, id }: { lang: Lang; destino: string
               return (
                 <article className={clases} key={plan.id}>
                   <h3>{vista.nombre}</h3>
-                  <p className="plan__subtitulo">{vista.subtitulo}</p>
 
                   <p className="plan__precio">
                     {moneda.format(periodo === 'anual' ? plan.anual : plan.mensual)}
