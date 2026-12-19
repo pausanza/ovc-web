@@ -375,10 +375,9 @@ export const comoAyudarPagina = {
       'En el Centro de Visitantes encontrarás nuestros productos: llévate un buen recuerdo de tu aventura y, de paso, aporta al cuidado del valle.',
     // Ilustraciones provisorias: reemplazar por fotos de los productos reales.
     items: [
-      { nombre: 'Jockeys', foto: { src: '/img/tienda/jockey.svg', width: 600, height: 600, alt: 'Jockey verde con el logo del valle' } },
+      { nombre: 'Mapa del Valle Cochamó', foto: { src: '/img/tienda/mapa.svg', width: 600, height: 600, alt: 'Mapa desplegado del Valle Cochamó con sus montañas, ríos y senderos' } },
       { nombre: 'Poleras', foto: { src: '/img/tienda/polera.svg', width: 600, height: 600, alt: 'Polera verde con el logo del valle' } },
-      { nombre: 'Botellas térmicas', foto: { src: '/img/tienda/termo.svg', width: 600, height: 600, alt: 'Botella térmica verde con el logo del valle' } },
-      { nombre: 'Stickers', foto: { src: '/img/tienda/stickers.svg', width: 600, height: 600, alt: 'Stickers con el logo del valle' } },
+      { nombre: 'Guía de campo del Valle Cochamó', foto: { src: '/img/tienda/guia.svg', width: 600, height: 600, alt: 'Guía de campo del Valle Cochamó' } },
     ],
   },
 }
