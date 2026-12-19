@@ -305,6 +305,7 @@ export const contenido: Contenido = {
       { nombre: 'Daniel Pastene', foto: 'daniel-pastene' },
       { nombre: 'Andrés Amengual', foto: 'andres-amengual' },
       { nombre: 'Daniel Seeliger', foto: 'daniel-seeliger' },
+      { nombre: 'Felipe Ugalde', foto: 'felipe-ugalde' },
       { nombre: 'Silvina Verdún', foto: 'silvina-verdun' },
     ],
   },
