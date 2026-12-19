@@ -214,7 +214,7 @@ export const contenido: Contenido = {
     cita: 'The decisions we make today determine the consequences of tomorrow.',
     citaFuente: 'Motto of the Cochamó Valley booking system',
     entrada:
-      'Cochamó is thousand-metre granite walls above evergreen forest, thousand-year-old alerces and meltwater rivers, at the end of a trail the arrieros opened more than a century ago. It is not a park: it is land whose owners opened the way in, and that openness is both its grace and its fragility. In a few years it has faced hydroelectric schemes, property developments and, less obviously but just as really, the very tourism that made it known.',
+      'Thousand-metre granite walls above evergreen forest, thousand-year-old alerces and meltwater rivers, and the Historic Cochamó Road, which the arrieros opened more than a century ago and which still crosses the Andes into Argentina. That is Cochamó. It is not a park: it is land belonging to neighbours who chose to open the way to those who come, and that openness is what makes it unique and, at the same time, fragile. In just a few years it has faced hydroelectric schemes, property developments and, though less visibly, the very tourism that made it known.',
   },
 
   hitos: [

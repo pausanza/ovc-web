@@ -205,7 +205,7 @@ export const contenido: Contenido = {
     cita: 'Las decisiones de hoy determinan las consecuencias de mañana.',
     citaFuente: 'Lema del sistema de reservas del Valle Cochamó',
     entrada:
-      'Cochamó son paredes de granito de mil metros sobre bosque siempreverde, alerces de mil años y ríos de deshielo, al final de un sendero que los arrieros abrieron hace más de un siglo. No es un parque: son tierras cuyos dueños abrieron el acceso, y esa apertura es a la vez su gracia y su fragilidad. En pocos años ha tenido enfrente hidroeléctricas, proyectos inmobiliarios y, de forma menos evidente pero igual de real, el propio turismo que lo hizo conocido.',
+      'Paredes de granito de mil metros sobre el bosque siempreverde, alerces milenarios y ríos de deshielo, y el Camino Histórico de Cochamó, que los arrieros abrieron hace más de un siglo y que todavía cruza la cordillera hasta Argentina. Así es Cochamó. No es un parque: son tierras de vecinos que decidieron abrir el paso a quienes llegan, y esa apertura es lo que lo hace único y, al mismo tiempo, frágil. En pocos años ha enfrentado hidroeléctricas, proyectos inmobiliarios y, aunque se note menos, el mismo turismo que lo dio a conocer.',
   },
 
   hitos: [
